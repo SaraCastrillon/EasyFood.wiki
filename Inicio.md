@@ -1,0 +1,2 @@
+
+Easy Food es una aplicación que tiene como objetivo facilitar la vida de los estudiantes y jóvenes a la hora de cocinar. Nuestro mayor aporte a este objetivo es brindarles a los usuarios una forma fácil y rápida de preparar sus alimentos con los ingredientes que ellos tienen disponibles en su nevera. Por otra parte permite que todos seamos*una comunidad y podamos aportar juntos compartiendo unos con otros aquellas recetas fáciles y rápidas que ya hemos preparado.
